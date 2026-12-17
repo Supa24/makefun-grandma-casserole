@@ -9,6 +9,8 @@ LINE = (
 def main() -> None:
     import os
 
+    assert len(LINE) <= 120, "grandma keeps it to one short text"
+
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(LINE)
